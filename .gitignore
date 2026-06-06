@@ -1,0 +1,17 @@
+﻿__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+logs/
+*.log
+*.err.log
+
+.vscode/
+
+*.pth
+*.pt
+*.ckpt
+
+data/
+modelnet40/
